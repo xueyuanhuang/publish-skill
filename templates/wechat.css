@@ -1,0 +1,135 @@
+/* 微信公众号排版样式 — 参照 styleb 风格 */
+
+/* 容器 */
+.wechat-article {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    font-size: 16px;
+    line-height: 2.0;
+    letter-spacing: 0.8px;
+    color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+}
+
+/* 段落 */
+.wechat-article p {
+    margin: 0 0 18px;
+}
+
+/* 标题 — h1/h2/h3 统一为加粗大字 */
+.wechat-article h1,
+.wechat-article h2,
+.wechat-article h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+    margin: 35px 0 6px;
+    line-height: 1.6;
+}
+
+/* 加粗 */
+.wechat-article strong {
+    color: #111;
+}
+
+/* 斜体 */
+.wechat-article em {
+    font-style: italic;
+}
+
+/* 行内代码 */
+.wechat-article code {
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* 引用块 */
+.wechat-article blockquote {
+    background: #f8f8f8;
+    border-left: 4px solid #FFD43B;
+    padding: 14px 18px;
+    margin: 20px 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.wechat-article blockquote p {
+    margin: 0;
+}
+
+/* 无序列表 */
+.wechat-article ul {
+    padding-left: 16px;
+    margin: 0 0 18px;
+}
+
+.wechat-article ul li {
+    margin: 0 0 8px;
+}
+
+/* 有序列表 */
+.wechat-article ol {
+    padding-left: 16px;
+    margin: 0 0 18px;
+}
+
+.wechat-article ol li {
+    margin: 0 0 8px;
+}
+
+/* 表格 */
+.wechat-article table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    font-size: 15px;
+}
+
+.wechat-article th,
+.wechat-article td {
+    border: 1px solid #ddd;
+    padding: 10px 14px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.wechat-article th {
+    background: #f5f5f5;
+    font-weight: 700;
+    color: #111;
+}
+
+.wechat-article tr:nth-child(even) td {
+    background: #fafafa;
+}
+
+/* 分隔线 */
+.wechat-article hr {
+    border: none;
+    margin: 35px 0;
+}
+
+/* 链接 */
+.wechat-article a {
+    color: #576b95;
+    text-decoration: none;
+}
+
+/* CTA 区域 */
+.wechat-cta {
+    margin: 0 0 18px;
+    font-weight: 700;
+    color: #111;
+}
+
+/* 作者签名 */
+.wechat-author {
+    margin: 20px 0 0;
+    font-size: 14px;
+    color: #999;
+}
